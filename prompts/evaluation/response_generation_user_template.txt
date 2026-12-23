@@ -1,0 +1,5 @@
+【場面】
+{context_ja}
+
+【相談者の発話】
+{utterance_ja}
