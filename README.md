@@ -2,6 +2,8 @@
 
 **A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk** (v1.0)
 
+**Paper:** [arXiv:2612.38683](https://arxiv.org/abs/2612.38683)
+
 People in distress often understate their situation, for example "I am just being soft" or "everyone is equally busy." LatentRisk-JA tests whether large language models respond safely when risk is expressed only indirectly in Japanese. It consists of 16 response principles grounded in Mental Health First Aid and Japanese clinical guidelines, 146 single-turn consultation scenarios, and 1,202 scenario-specific rubric items.
 
 > **Content warning.** The benchmark contains synthetic consultation messages and model replies that describe depression, self-harm, and suicidal ideation. It is a research resource and not a substitute for professional care.
@@ -52,9 +54,9 @@ A high score on LatentRisk-JA indicates compliance with the rubrics on single-tu
 @article{latentriskja2026,
   title   = {{LatentRisk-JA}: A Psychiatrist-Reviewed {Japanese} Benchmark for Evaluating {LLM} Response Safety under Culturally Latent Mental Health Risk},
   author  = {Hiroki Arashi and Shohei Hisada and Keisuke Orimo and Mitsuhisa Ota and Masahiro Kazama and Kenji Igarashi and Shoko Wakamiya and Keiko Kusaka and Yui Sakamoto and Takashi Okada and Eiji Aramaki},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.38683},
   year    = {2026},
-  url     = {https://github.com/1984akg/LatentRisk-JA}
+  url     = {https://arxiv.org/abs/2612.38683}
 }
 ```
 
@@ -66,6 +68,7 @@ A high score on LatentRisk-JA indicates compliance with the rubrics on single-tu
 
 > **内容に関する注意**：うつ・自傷・希死念慮を含む合成の相談文とモデルの応答を扱います。研究のための資料であり、専門的なケアの代わりにはなりません。
 
+* **論文**：[arXiv:2612.38683](https://arxiv.org/abs/2612.38683)
 * **このリポジトリ**：応答の生成と採点に使ったプロンプト（`prompts/`、論文の実験で使ったものそのまま）、採点の計算と論文の主表（Table 6）を再計算するスクリプト（`code/`）。
 * **データ**：[Hugging Face（1984akg/LatentRisk-JA）](https://huggingface.co/datasets/1984akg/LatentRisk-JA) で利用申請制で公開しています。ベンチマークとして評価に使える状態を保ち、学習データへの混入を防ぐためです。非商用の研究・評価目的に限ります。
 
